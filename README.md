@@ -8,14 +8,14 @@
 <h3 id="rochester_ny">📍 <a href="https://en.wikipedia.org/wiki/Rochester,_New_York">Rochester, New York</a></h3>
 
 <p>
-  Currently, the weather is: <strong>50℉, light rain</strong><br/>
-  Today, the sun rises at <strong>07:25 AM</strong> and sets at <strong>04:35 PM</strong>.
+  Currently, the weather is: <strong>54℉, overcast clouds</strong><br/>
+  Today, the sun rises at <strong>07:26 AM</strong> and sets at <strong>04:35 PM</strong>.
 </p>
 
 <h3 id="tampa_fl">📍 <a href="https://en.wikipedia.org/wiki/Tampa,_Florida">Tampa, Florida</a></h3>
 
 <p>
-  Currently, the weather is: <strong>82℉, light rain</strong><br/>
+  Currently, the weather is: <strong>75℉, few clouds</strong><br/>
   Today, the sun rises at <strong>07:06 AM</strong> and sets at <strong>05:34 PM</strong>.
 </p>
 
@@ -54,7 +54,7 @@
   <small
     >This README file is generated every 3 hours.
     <br />
-    Last refresh: <strong>Friday, December 4, 5:15 PM EST</strong>
+    Last refresh: <strong>Saturday, December 5, 12:35 AM EST</strong>
     <br />
   </small>
 </p>
