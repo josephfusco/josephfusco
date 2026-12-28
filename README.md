@@ -9,13 +9,13 @@
 
 <p>
   Currently, the weather is: <strong>37℉, overcast clouds</strong><br/>
-  Today, the sun rises at <strong>07:41 AM</strong> and sets at <strong>04:41 PM</strong>.
+  Today, the sun rises at <strong>07:41 AM</strong> and sets at <strong>04:42 PM</strong>.
 </p>
 
 <h3 id="tampa_fl">📍 <a href="https://en.wikipedia.org/wiki/Tampa,_Florida">Tampa, Florida</a></h3>
 
 <p>
-  Currently, the weather is: <strong>62℉, scattered clouds</strong><br/>
+  Currently, the weather is: <strong>51℉, broken clouds</strong><br/>
   Today, the sun rises at <strong>07:19 AM</strong> and sets at <strong>05:42 PM</strong>.
 </p>
 
@@ -54,7 +54,7 @@
   <small
     >This README file is generated every 3 hours.
     <br />
-    Last refresh: <strong>Sunday, December 27, 7:27 PM EST</strong>
+    Last refresh: <strong>Monday, December 28, 5:42 AM EST</strong>
     <br />
   </small>
 </p>
